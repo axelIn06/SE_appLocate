@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal para AppCompatActivity -->
+    <style name="Theme.SE_appLocate" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Colores básicos -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryDark">#3700B3</item>
+        <item name="colorAccent">#03DAC5</item>
+
+        <!-- Fondo de la app -->
+        <item name="android:windowBackground">@android:color/white</item>
+
+        <!-- Color del texto -->
+        <item name="android:textColorPrimary">@android:color/black</item>
+
+        <!-- Sin action bar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

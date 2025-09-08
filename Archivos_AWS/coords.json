@@ -1,0 +1,5 @@
+``` bash
+cd /var/www/html
+sudo chmod 777 coords.json
+sudo chmod 777 /var/www/html
+```
